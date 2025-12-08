@@ -1,0 +1,11 @@
+mol,kubq_data,label,EC50 (nM),DC50 (nM),logEC50,logDC50,simulated,top,trj,split,E3,POI
+8BU2,kubq_cdk12_2024-08-29/8BU2-3_raw-ubq-data_B.dat,Degrader,9,13.0,0.95,1.11,Yes,8BU2-3/strip_label.pdb,8BU2-3/strip.xtc,train,A,B C
+8BU1,kubq_cdk12_2024-08-29/8BU1-3_raw-ubq-data_B.dat,Degrader,13,12.0,1.11,1.08,Yes,8BU1-3/strip_label.pdb,8BU1-3/strip.xtc,train,A,B C
+6TD3,kubq_cdk12_2024-08-29/6TD3-3_raw-ubq-data_B.dat,Degrader,16,24.0,1.2,1.38,Yes,6TD3-3/strip_label.pdb,6TD3-3/strip.xtc,val,A,B C
+8BU5,kubq_cdk12_2024-08-29/8BU5-3_raw-ubq-data_B.dat,Degrader,16,14.0,1.2,1.15,Yes,8BU5-3/strip_label.pdb,8BU5-3/strip.xtc,val,A,B C
+8BUG,kubq_cdk12_2024-08-29/8BUG-3_raw-ubq-data_B.dat,Weak,43,493.0,1.63,2.69,Yes,8BUG-3/strip_label.pdb,8BUG-3/strip.xtc,train,A,B C
+8BUT,kubq_cdk12_2024-08-29/8BUT-3_raw-ubq-data_B.dat,Weak,169,917.0,2.23,2.96,Yes,8BUT-3/strip_label.pdb,8BUT-3/strip.xtc,train,A,B C
+8BUN,kubq_cdk12_2024-08-29/8BUN-3_raw-ubq-data_B.dat,Weak,17,1029.0,1.23,3.01,Yes,8BUN-3/strip_label.pdb,8BUN-3/strip.xtc,val,A,B C
+8BUD,kubq_cdk12_2024-08-29/8BUD-3_raw-ubq-data_B.dat,ND,303,inf,2.48,5.0,Yes,8BUD-3/strip_label.pdb,8BUD-3/strip.xtc,train,A,B C
+8BU9,kubq_cdk12_2024-08-29/8BU9-3_raw-ubq-data_B.dat,ND,703,inf,2.85,5.0,Yes,8BU9-3/strip_label.pdb,8BU9-3/strip.xtc,val,A,B C
+8BUR,kubq_cdk12_2024-08-29/8BUR-3_raw-ubq-data_B.dat,Weak,1916,3569.0,3.28,3.55,Yes,8BUR-3/strip_label.pdb,8BUR-3/strip.xtc,val,A,B C
